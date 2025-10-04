@@ -1,0 +1,13 @@
+# Authi 1.0 Requirements
+
+# Core Python libraries (included in standard library)
+# - csv: For reading CSV files
+# - json: For data export
+# - pathlib: For file path handling
+# - typing: For type hints
+# - dataclasses: For data structures
+
+# No external dependencies required - uses only Python standard library
+# Compatible with Python 3.7+
+
+
